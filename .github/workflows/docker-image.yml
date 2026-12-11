@@ -30,12 +30,12 @@ jobs:
     - name: Buil docker images
       run: |
         docker build -t vatusay/docker-graphql:0.0.2 .
-        docker build -t vatusay/docker-graphql: .
+        docker build -t vatusay/docker-graphql:latest .
 
     - name: Push docker images
       run: |
         docker push vatusay/docker-graphql:0.0.2
-        docker push vatusay/docker-graphql
+        docker push vatusay/docker-graphql:latest
         
         
       
