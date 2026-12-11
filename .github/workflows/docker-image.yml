@@ -26,6 +26,14 @@ jobs:
         echo "iniciando login" |
         docker login -u $DOCKER_USER -p $DOCKER_PASSWORD
         echo "Fin login"
+
+    - name: Buil docker images
+      run: |
+        docker build -t vatusay/docker-graphql:0.0.2 .
+
+    - name: Push docker images
+      run: |
+        docker push vatusay/docker-graphql:0.0.2
         
         
       
